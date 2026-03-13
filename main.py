@@ -10,7 +10,7 @@ from langchain_core.tools import tool
 from tavily import TavilyClient
 
 
-# 2. Tavily 클라이언트 초기화
+# 2. Tavily 클라이언트 초기화ㅊ
 tavily_client = TavilyClient()
 
 # tool 데코레이터: 일반 Python 함수를 LLM용 '도구'로 자동 변환
